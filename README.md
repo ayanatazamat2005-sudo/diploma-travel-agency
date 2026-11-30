@@ -40,3 +40,7 @@
 ### 4. Sequence: Жекелендірілген тур таңдау
 
 ![Sequence](docs/diagrams/04-sequence.png)
+
+5. ER диаграммасы
+![ER](diagrams/05-er.png)
+Деректер қоры (SQLite): db/schema.sql, db/queries.sql
