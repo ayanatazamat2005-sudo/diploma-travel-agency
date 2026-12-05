@@ -52,3 +52,28 @@
 ![Context](diagrams/05-c4-context.png)
 
 ![Container](diagrams/05-c4-container.png)
+
+### 7. Интерфейс
+
+Figma: [ССЫЛКА НА FIGMA]
+
+Прототип: [prototype.txt](prototype.txt)
+
+![01-login](diagrams/ui/01-login.png)
+![02-catalog](diagrams/ui/02-catalog.png)
+![03-tour](diagrams/ui/03-tour.png)
+![04-visa-select](diagrams/ui/04-visa-select.png)
+![05-checklist](diagrams/ui/05-checklist.png)
+![06-form](diagrams/ui/06-form.png)
+![07-validation](diagrams/ui/07-validation.png)
+![08-my-applications](diagrams/ui/08-my-applications.png)
+![09-manager-dashboard](diagrams/ui/09-manager-dashboard.png)
+![10-admin-rules](diagrams/ui/10-admin-rules.png)
+
+### 8. Сапа
+
+Тест-кейстер: [tests.md](docs/tests.md)
+
+Жобалау үлгісі (State), қауіпсіздік (STRIDE), өнімділік талаптары: [quality.md](docs/quality.md)
+
+Жобалау үлгісінің коды: [code/ApplicationState.php](code/ApplicationState.php)
