@@ -55,7 +55,7 @@
 
 ### 7. Интерфейс
 
-Figma: [ССЫЛКА НА FIGMA]
+Figma: https://www.figma.com/design/xgTo6gSrAXV9Jiq7MxnwBp/TravelAssist-prototype?node-id=0-1&p=f&t=76RvQKsHKchzYPJD-0
 
 Прототип: [prototype.txt](prototype.txt)
 
