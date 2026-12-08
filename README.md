@@ -130,5 +130,4 @@ Figma: https://www.figma.com/design/xgTo6gSrAXV9Jiq7MxnwBp/TravelAssist-prototyp
 
 Жобалау үлгісінің коды: [code/ApplicationState.php](code/ApplicationState.php)
 
-Схема (кестелер): db/schema.sql
-Үлгі сұраулар: db/queries.sql
+
