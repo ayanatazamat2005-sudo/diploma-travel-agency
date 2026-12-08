@@ -60,18 +60,18 @@ TravelAssist — туристік фирманың жұмысын автомат
 Менеджерге арналған тапсырыстарды өңдеу.
 Әкімші арқылы жүйені басқару.
 Диаграммалар
-# 1. Use Case диаграммасы
+### 1. Use Case диаграммасы
 
 Жүйенің қолданылу сценарийлерін көрсетеді. Клиент параметр енгізіп, тур таңдап, тапсырыс береді; менеджер тапсырыстарды өңдейді; әкімші жүйені басқарады.
 ![Use Case](diagrams/01-usecase.png)
 
 
-# 2. Class диаграммасы
+###  2. Class диаграммасы
 
 Жүйенің негізгі кластарын (пайдаланушы, тур, тапсырыс және т.б.), олардың атрибуттары мен әдістерін, сондай-ақ кластар арасындағы байланыстарды сипаттайды.
 ![Class](diagrams/02-class.png)
 
-3. Activity диаграммасы: Жекелендірілген тур таңдау
+### 3. Activity диаграммасы: Жекелендірілген тур таңдау
 
 Тур таңдау процесінің қадамдарын көрсетеді:
 
@@ -80,30 +80,47 @@ TravelAssist — туристік фирманың жұмысын автомат
 Жүйе сәйкес турларды іріктейді.
 Клиент турды таңдайды.
 Тапсырыс сақталады.
-### 3. Activity: Жекелендірілген тур таңдау
+![Activity](diagrams/03-activity.png)
 
 
-4. Sequence диаграммасы: Жекелендірілген тур таңдау
+### 4. Sequence диаграммасы: Жекелендірілген тур таңдау
 
 Клиент, интерфейс, жүйе және деректер қоры арасындағы хабарламалардың уақыт бойынша ретін көрсетеді: сұрау жіберу, деректер қорынан турларды іріктеу, нәтижені қайтару, тапсырысты сақтау.
 
-Sequence
+![Sequence](diagrams/04-sequence.png)
 
-5. ER диаграммасы
+### 5. ER диаграммасы
 
 Деректер қорының кестелерін, кілттерін және олардың арасындағы байланыстарды көрсетеді.
 
-ER
+![ER](diagrams/05-er.png)
 
-6. Архитектура (C4)
+### 6. Архитектура (C4)
 
 Жүйенің құрылымын бірнеше деңгейде сипаттайды: пайдаланушылар, веб-қосымша және деректер қоры, олардың өзара әрекеттесуі.
 
-C4
-
+![Context](diagrams/05-c4-context.png)
+![Container](diagrams/05-c4-container.png)
 Деректер қоры
-
+[db/schema.sql](db/schema.sql), [db/queries.sql](db/queries.sql)
 Жүйе SQLite деректер қорын қолданады. 
+
+### 7. Интерфейс
+
+Figma: https://www.figma.com/design/xgTo6gSrAXV9Jiq7MxnwBp/TravelAssist-prototype?node-id=0-1&p=f&t=76RvQKsHKchzYPJD-0
+
+Прототип: [prototype.txt](prototype.txt)
+
+![01-login](diagrams/ui/01-login.png)
+![02-catalog](diagrams/ui/02-catalog.png)
+![03-tour](diagrams/ui/03-tour.png)
+![04-visa-select](diagrams/ui/04-visa-select.png)
+![05-checklist](diagrams/ui/05-checklist.png)
+![06-form](diagrams/ui/06-form.png)
+![07-validation](diagrams/ui/07-validation.png)
+![08-my-applications](diagrams/ui/08-my-applications.png)
+![09-manager-dashboard](diagrams/ui/09-manager-dashboard.png)
+![10-admin-rules](diagrams/ui/10-admin-rules.png)
 
 ### 8. Сапа
 
