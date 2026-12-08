@@ -103,7 +103,7 @@ TravelAssist — туристік фирманың жұмысын автомат
 ![Container](diagrams/05-c4-container.png)
 Деректер қоры
 [db/schema.sql](db/schema.sql), [db/queries.sql](db/queries.sql)
-Жүйе SQLite деректер қорын қолданады. 
+### Жүйе SQLite деректер қорын қолданады. 
 
 ### 7. Интерфейс
 
